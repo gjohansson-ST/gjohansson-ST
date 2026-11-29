@@ -2,7 +2,7 @@
 
 I am G Johansson, mainly contributing to the Home Assistant project and some of the libs it's using.
 
-[![Sponsor gjohansson-ST via GitHub Sponsors][github-sponsors-shield]][github-sponsors]
+[![Sponsor gjohansson-ST via GitHub Sponsors][github-sponsors-shield]][github-sponsors] [![Support gjohansson via Ko-fi][ko-fi-shield]][ko-fi] [![Buy gjohansson a coffee][buy-me-a-coffee-shield]][buy-me-a-coffee]
 
 ## 📈 GitHub Stats
 
@@ -13,8 +13,12 @@ I am G Johansson, mainly contributing to the Home Assistant project and some of 
 - Email: [Mail me](mailto:goran.johansson@shiftit.se)
 - Twitter: [@gjohansson](https://twitter.com/gjohansson)
 
-[github-sponsors-shield]: https://img.shields.io/badge/Sponsor-Me-blue?style=for-the-badge&logo=github
+[github-sponsors-shield]: https://img.shields.io/badge/GitHub_Sponsors-Sponsor_me-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white
 [github-sponsors]: https://github.com/sponsors/gjohansson-ST
+[ko-fi-shield]: https://img.shields.io/badge/Ko--fi-Support_me-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white
+[ko-fi]: https://ko-fi.com/gjohansson
+[buy-me-a-coffee-shield]: https://img.shields.io/badge/Buy_Me_a_Coffee-Support_me-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black
+[buy-me-a-coffee]: https://buymeacoffee.com/gjohansson
 
 <!--
 **gjohansson-ST/gjohansson-ST** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
