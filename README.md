@@ -1,15 +1,17 @@
 ## Hi there 👋
 
-I am G Johansson, mainly contributing to the Home Assistant project and some of the libs it's using.
+I am G Johansson, mainly contributing to the [Home Assistant](https://github.com/home-assistant) project and some of the libs it's using.
 
 [![Sponsor gjohansson-ST via GitHub Sponsors][github-sponsors-shield]][github-sponsors] [![Support gjohansson via Ko-fi][ko-fi-shield]][ko-fi] [![Buy gjohansson a coffee][buy-me-a-coffee-shield]][buy-me-a-coffee]
 
 ## 📈 GitHub Stats
 
-![Gjohansson-ST's GitHub stats](https://github-readme-stats.vercel.app/api?username=gjohansson-ST&show_icons=true&theme=radical)
+![Gjohansson-ST's GitHub stats](https://github-stats-extended.vercel.app/api?username=gjohansson-ST&rank_icon=github&custom_title=My%20GitHub%20Stats&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=blue_navy)
+
 
 ## 📫 How to reach me
 
+- Discord: [@gjohansson](https://discord.com)
 - Email: [Mail me](mailto:goran.johansson@shiftit.se)
 - Twitter: [@gjohansson](https://twitter.com/gjohansson)
 
